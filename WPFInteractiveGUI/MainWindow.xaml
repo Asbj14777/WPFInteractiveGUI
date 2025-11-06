@@ -1,0 +1,70 @@
+﻿<Window x:Class="WPFInteractiveGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFInteractiveGUI"
+        mc:Ignorable="d"
+        Title="Person Vindue" Height="400" Width="500">
+    <Grid x:Name="vindue1" Margin="0,0,0,-6" Background="Black">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="49*"/>
+            <RowDefinition Height="341*"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="147*"/>
+            <ColumnDefinition Width="353*"/>
+        </Grid.ColumnDefinitions>
+        <Label x:Name="person_cout_label" Content="Person Count : 0&#xD;&#xA;" HorizontalAlignment="Left" Margin="60,25,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.1,0.553" Width="105" Grid.ColumnSpan="2" Grid.RowSpan="2" Foreground="White" Background="Blue"/>
+        <Label x:Name="index_label" Content="Index : 0" HorizontalAlignment="Left" Margin="64,25,0,0" VerticalAlignment="Top" RenderTransformOrigin="1.606,0.456" Grid.Column="1" Grid.RowSpan="2" Background="Blue" Foreground="White"/>
+        <Label Content="First Name" HorizontalAlignment="Left" Margin="60,31,0,0" VerticalAlignment="Top" Background="#FF0000F2" Foreground="White" Grid.Row="1"/>
+        <Label Content="Last Name" HorizontalAlignment="Left" Margin="60,93,0,0" VerticalAlignment="Top" Foreground="White" Background="Blue" Grid.Row="1"/>
+        <Label Content="Age" HorizontalAlignment="Left" Margin="60,147,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.424,1.817" Background="Blue" Foreground="White" Grid.Row="1"/>
+        <Label Content="Phone Number" HorizontalAlignment="Left" Margin="60,199,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2" Background="Blue" Foreground="White" Grid.Row="1"/>
+        <TextBox x:Name="firstname_textbox" HorizontalAlignment="Left" Margin="31,35,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Grid.Column="1" TextChanged="TextBox_TextChanged" IsEnabled="False" Grid.Row="1"/>
+        <TextBox x:Name="lastname_textbox" HorizontalAlignment="Left" Margin="31,97,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Grid.Column="1" IsEnabled="False" Grid.Row="1" TextChanged="lastname_textbox_TextChanged"/>
+        <TextBox x:Name="age_textbox" HorizontalAlignment="Left" Margin="31,151,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Grid.Column="1" TextChanged="TextBox_TextChanged_1" IsEnabled="False" Grid.Row="1"/>
+        <TextBox x:Name="telephonenr_textbox" HorizontalAlignment="Left" Margin="31,203,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="120" Grid.Column="1" IsEnabled="False" Grid.Row="1" TextChanged="telephonenr_textbox_TextChanged"/>
+        <Button x:Name="newperson_button" Content="New Person" HorizontalAlignment="Left" Margin="213,31,0,0" VerticalAlignment="Top" Width="78" Grid.Column="1" Click="newperson_button_Click" Grid.Row="1">
+            <Button.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="White" Offset="1"/>
+                </LinearGradientBrush>
+            </Button.Background>
+        </Button>
+        <Button x:Name="delete_person_button" Content="Delete Person" HorizontalAlignment="Left" Margin="213,97,0,0" VerticalAlignment="Top" Click="Button_Click" Grid.Column="1" Grid.Row="1">
+            <Button.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="White" Offset="1"/>
+                </LinearGradientBrush>
+            </Button.Background>
+        </Button>
+        <Button x:Name="up_button" Content="Up" HorizontalAlignment="Left" Margin="213,158,0,0" VerticalAlignment="Top" Width="78" Grid.Column="1" Click="up_button_Click" Grid.Row="1" RenderTransformOrigin="0.5,0.5">
+            <Button.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="White" Offset="1"/>
+                </LinearGradientBrush>
+            </Button.Background>
+            <Button.RenderTransform>
+                <TransformGroup>
+                    <ScaleTransform/>
+                    <SkewTransform AngleX="0"/>
+                    <RotateTransform/>
+                    <TranslateTransform X="0"/>
+                </TransformGroup>
+            </Button.RenderTransform>
+        </Button>
+        <Button x:Name="down_button" Content="Down" HorizontalAlignment="Left" Margin="213,206,0,0" VerticalAlignment="Top" Width="78" Grid.Column="1" Click="down_button_Click" Grid.Row="1">
+            <Button.Background>
+                <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                    <GradientStop Color="Black"/>
+                    <GradientStop Color="White" Offset="1"/>
+                </LinearGradientBrush>
+            </Button.Background>
+        </Button>
+
+    </Grid>
+</Window>

@@ -1,0 +1,24 @@
+﻿<Window x:Class="WPFSimpleGUI.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFSimpleGUI"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="300" Width="500">
+    <Grid>
+        <Label Content="1" HorizontalAlignment="Left" Margin="10,10,0,0" VerticalAlignment="Top"/>
+        <Label Content="2" HorizontalAlignment="Left" Margin="10,66,0,0" VerticalAlignment="Top" RenderTransformOrigin="-0.295,0.435" Width="35" Height="37"/>
+        <Label Content="3" HorizontalAlignment="Left" Margin="10,0,0,0" VerticalAlignment="Center" Height="42" RenderTransformOrigin="0.724,0.541"/>
+        <Button x:Name="button1" Content="Scroll Up" HorizontalAlignment="Left" Margin="315,36,0,0" VerticalAlignment="Top" Width="67" Click="Button_Click_1"/>
+        <Button Content="Clear" HorizontalAlignment="Left" Margin="315,95,0,0" VerticalAlignment="Top" Width="67" Click="Button_Click_2"/>
+        <Button Content="Scroll Down" HorizontalAlignment="Left" Margin="315,175,0,0" VerticalAlignment="Top" Click="Button_Click"/>
+        <TextBox x:Name="textbox1" HorizontalAlignment="Left" Margin="111,23,0,0" TextWrapping="Wrap" Text="text1" VerticalAlignment="Top" Width="120" TextChanged="textbox1_TextChanged"/>
+        <TextBox x:Name="textbox2" HorizontalAlignment="Left" Margin="111,66,0,0" TextWrapping="Wrap" Text="text2" VerticalAlignment="Top" Width="120"/>
+        <TextBox x:Name="textbox3" HorizontalAlignment="Left" Margin="111,121,0,0" TextWrapping="Wrap" Text="text3" VerticalAlignment="Top" Width="120" TextChanged="TextBox_TextChanged_1"/>
+        <TextBox x:Name="textbox4" HorizontalAlignment="Left" Margin="111,177,0,0" TextWrapping="Wrap" Text="text4" VerticalAlignment="Top" Width="120" TextChanged="TextBox_TextChanged"/>
+        <Label Content="4" HorizontalAlignment="Left" Margin="18,177,0,0" VerticalAlignment="Top"/>
+
+
+    </Grid>
+</Window>
