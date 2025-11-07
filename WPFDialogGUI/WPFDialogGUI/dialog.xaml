@@ -1,0 +1,30 @@
+﻿<Window x:Name="dialog1" x:Class="WPFDialogGUI.dialog"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WPFDialogGUI"
+        mc:Ignorable="d"
+        Title="Tilføj Blomstersort" Height="400" Width="400">
+    <Grid>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="69*"/>
+            <ColumnDefinition Width="155*"/>
+            <ColumnDefinition Width="176*"/>
+        </Grid.ColumnDefinitions>
+        <Label Content="Navn:" HorizontalAlignment="Left" Margin="10,21,0,0" VerticalAlignment="Top"/>
+        <Label Content="Billede(sti):" HorizontalAlignment="Left" Margin="10,52,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+        <Label Content="Produktionstid:" HorizontalAlignment="Left" Margin="10,112,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+        <Label Content="Halveringtid: " HorizontalAlignment="Left" Margin="15,249,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.45,1.919" Grid.ColumnSpan="2"/>
+        <Label Content="Størrelse:" HorizontalAlignment="Left" Margin="21,275,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2"/>
+        <TextBox x:Name="halvering_text" HorizontalAlignment="Left" Margin="43,253,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="257" Grid.ColumnSpan="2" TextChanged="halvering_text_TextChanged" Grid.Column="1"/>
+        <TextBox x:Name="size_text" HorizontalAlignment="Left" Margin="43,283,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="257" Grid.ColumnSpan="2" TextChanged="size_text_TextChanged" Grid.Column="1"/>
+        <TextBox x:Name="pro_tid_text" HorizontalAlignment="Left" Margin="53,116,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="257" Grid.ColumnSpan="2" TextChanged="pro_tid_text_TextChanged" LostFocus="pro_tid_text_LostFocus" Grid.Column="1"/>
+        <TextBox x:Name="image_text" HorizontalAlignment="Left" Margin="53,60,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="257" Grid.ColumnSpan="2" TextChanged="image_text_TextChanged" LostFocus="image_text_LostFocus" Grid.Column="1"/>
+        <TextBox x:Name="navn_textbox" Grid.ColumnSpan="2" HorizontalAlignment="Left" Margin="53,25,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="257" TextChanged="TextBox_TextChanged" Grid.Column="1"/>
+        <Image x:Name="image1" HorizontalAlignment="Left" Height="100" Margin="10,138,0,0" VerticalAlignment="Top" Width="100" Grid.ColumnSpan="2"/>
+        <Button x:Name="ok_button" Content="OK" HorizontalAlignment="Left" Margin="0,330,0,0" VerticalAlignment="Top" Click="Button_Click" RenderTransformOrigin="0.961,2.821" Grid.Column="2" Width="72" IsEnabled="False"/>
+        <Button Grid.Column="2" Content="Fortryd" HorizontalAlignment="Left" Margin="88,330,0,0" VerticalAlignment="Top" Click="Button_Click_1" Width="67"/>
+
+    </Grid>
+</Window>
